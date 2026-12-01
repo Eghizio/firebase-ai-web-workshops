@@ -33,9 +33,6 @@ const MODEL_NAME = "gemini-3.5-flash-lite";
 // const MODEL_NAME = "gemini-3.8-flash";
 // const MODEL_NAME = "gemini-4-hydrogen";
 
-const MILESTONE = 10;
-// const MILESTONE = 42;
-
 // Elementy DOM
 const loginBtn = document.getElementById("login-btn");
 const playerInfo = document.getElementById("player-info");
@@ -43,9 +40,11 @@ const scoreEl = document.getElementById("score");
 const clickBtn = document.getElementById("click-btn");
 const aiCommentEl = document.getElementById("ai-comment");
 const feedListEl = document.getElementById("feed-list");
+const milestoneEl = document.getElementById("milestone");
 
 let score = 0;
 let playerName = "Anonim";
+let milestone = 10;
 
 // =========================================================
 // 🎯 CHECKPOINT 1 (00:10 - 00:30): LOGOWANIE
@@ -67,9 +66,11 @@ clickBtn.addEventListener("click", async () => {
   // ✅ TODO 2:
   // 2.1. Zwiększ wynik o jeden.
   // 2.2. Wyświetl wynik w `scoreEl.textContent`.
+  // ⭐ BONUS 2.3:. Zmieniaj progresywnie cel `milestone` i zaktualizuj text `milestoneEl`.
+  // ============ ⬇️ Miejsce na twój kod ⬇️ ============
 
   // Co 10 kliknięć wywołujemy AI
-  if (score % MILESTONE === 0) {
+  if (score % milestone === 0) {
     await generateAIRoast(score);
   }
 });
@@ -96,3 +97,9 @@ async function generateAIRoast(currentScore) {
 // ✅ TODO 5:
 // 5.1. Użyj `onSnapshot` na kolekcji "roasts" (posortowanej po `createdAt` desc, limit 10) i wyświetl wpisy w liście `feedListEl`.
 // ============ ⬇️ Miejsce na twój kod ⬇️ ============
+
+// =========================================================
+// 🎯 CHECKPOINT 4 (01:10 - 01:20): Remix & Bonus
+// =========================================================
+// ✅ TODO 6:
+// ⭐ BONUS 6.1: Dostosuj aplikację pod siebie 😉

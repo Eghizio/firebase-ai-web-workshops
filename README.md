@@ -45,10 +45,16 @@ npm install
 3. Uruchom lokalny serwer deweloperski:
 
 ```bash
-   npm run dev
+npm run dev
 ```
 
 Otwórz w przeglądarce adres wyświetlony w terminalu (zazwyczaj http://localhost:5173).
+
+4. Budowanie projektu:
+
+```bash
+npm run build
+```
 
 ## 📁 3. Struktura projektu (Gdzie piszemy kod?)
 
@@ -63,6 +69,8 @@ Projekt korzysta z bundlera Vite. Podział plików wygląda następująco:
 • `/firebase.json` — gotowa konfiguracja Firebase Hosting dopasowana pod folder wynikowy Vite (dist).
 
 ## ☁️ 4. Konfiguracja Firebase Console (Krok po kroku)
+
+> Zerknij do SETUP.md 😉
 
 Aby uruchomić grę na własnym zapleczu chmurowym:
 
@@ -82,7 +90,7 @@ Krok 2: Authentication (Logowanie)
 Krok 3: Cloud Firestore (Baza danych na żywo)
 
 1. Wybierz **Build** -> **Firestore Database** -> **Create database**.
-2. Wybierz lokalizację serwera (np. _**eur3 – Europa**_) i uruchom bazę w trybie **Test mode** (lub wklej reguły bezpieczeństwa podane przez prowadzącego w zakładce Rules).
+2. Wybierz lokalizację serwera (np. _**eur3 - Europa**_) i uruchom bazę w trybie **Test mode** (lub wklej reguły bezpieczeństwa podane przez prowadzącego w zakładce Rules).
 
 Krok 4: Firebase AI Logic & App Check (Model Gemini)
 
@@ -92,12 +100,12 @@ Krok 4: Firebase AI Logic & App Check (Model Gemini)
 
 ## ⏱️ 5. Plan Warsztatów
 
-• 00:00 – 00:10 (10 min): Intro & Setup
-• 00:10 – 00:30 (20 min): Rejestracja/logowanie i publikacja w chmurze - Auth & Hosting
-• 00:30 – 00:50 (20 min): Dodajemy AI do naszej gry - AI Logic
-• 00:50 – 01:10 (20 min): Multiplayer - Firestore
-• 01:10 – 01:20 (10 min): Remix & Bonus
-• 01:20 – 01:25 (5 min): Finał & Showcase
+• 00:00 - 00:10 (10 min): Intro & Setup
+• 00:10 - 00:30 (20 min): Rejestracja/logowanie i publikacja w chmurze - Auth & Hosting
+• 00:30 - 00:50 (20 min): Dodajemy AI do naszej gry - AI Logic
+• 00:50 - 01:10 (20 min): Multiplayer - Firestore
+• 01:10 - 01:20 (10 min): Remix & Bonus
+• 01:20 - 01:25 (5 min): Finał & Showcase
 
 ## 🌐 6. Publikacja gry w internecie (Firebase Hosting + Vite)
 
@@ -132,9 +140,9 @@ Po chwili w terminalu pojawi się publiczny adres Twojej gry (https://web.app)! 
 
 ## 👨‍🏫 8. Linki prowadzącego i materiały dodatkowe
 
-• Prezentacja / Slajdy: [TUTAJ_WKLEJ_LINK]
-• Demo działającej gry: [TUTAJ_WKLEJ_LINK]
-• Dokumentacja Firebase AI Logic: google.com
-• Dokumentacja Cloud Firestore: google.com
-• LinkedIn: [https://www.linkedin.com/in/jacob-wasik](https://www.linkedin.com/in/jacob-wasik)
-• Strona: [https://www.jakubwasik.com](https://www.jakubwasik.com)
+• LinkedIn: https://www.linkedin.com/in/jacob-wasik
+• Strona: https://www.jakubwasik.com
+• Repozytorium: https://github.com/Eghizio/firebase-ai-web-workshops
+
+<!-- • Prezentacja / Slajdy: [TUTAJ_WKLEJ_LINK] -->
+<!-- • Demo działającej gry: [TUTAJ_WKLEJ_LINK] -->

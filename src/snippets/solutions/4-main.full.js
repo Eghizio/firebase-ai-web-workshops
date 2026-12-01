@@ -112,6 +112,7 @@ onSnapshot(q, (snapshot) => {
   feedListEl.innerHTML = "";
   snapshot.forEach((doc) => {
     const data = doc.data();
+
     const li = document.createElement("li");
     li.textContent = `[${data.player} • ${data.score} kliknięć]: ${data.text}`;
     feedListEl.appendChild(li);

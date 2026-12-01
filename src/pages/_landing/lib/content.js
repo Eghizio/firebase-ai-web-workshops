@@ -60,6 +60,7 @@ const content = `
     <p>Pozostańmy w kontakcie 😉</p>
     <ul>
       <li><a href="https://www.linkedin.com/in/jacob-wasik/" target="_blank">Jakub Wąsik</a></li>
+      <li><a href="https://github.com/Eghizio/firebase-ai-web-workshops" target="_blank">Repozytorium</a></li>
     </ul>
   </div>
 </section>
