@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/nav.css">
+    <title>Auth - Firebase</title>
+    
+    <style>
+        body { font-family: system-ui, sans-serif; max-width: 600px; margin: 2rem auto; padding: 0 1rem; line-height: 1.5; }
+        .box { border: 1px solid #ddd; padding: 1rem; border-radius: 8px; margin-bottom: 1rem; }
+        input, button { padding: 0.5rem; margin: 0.25rem 0; }
+        button { cursor: pointer; }
+        input { width: 70%; }
+        #czat { height: 250px; overflow-y: auto; background: #f9f9f9; padding: 0.5rem; border: 1px solid #eee; }
+        .msg { margin-bottom: 0.5rem; padding: 0.4rem; border-radius: 4px; }
+        .user { background: #e3f2fd; }
+        .ai { background: #f1f8e9; }
+        .hidden { display: none; }
+        .avatar { border-radius: 50%; }
+        code { display: block; }
+    </style>
+
+    <!-- <script type="module" src="./0-basic.js" defer></script> -->
+    <!-- <script type="module" src="./1-providers.js" defer></script> -->
+    <script type="module" src="./2-full.js" defer></script>
+
+</head>
+<body id="body">
+    <a href="/">&lt; Strona Głowna</a>
+
+    <section id="auth-box" class="box">
+
+        <h3>1. Zaloguj się lub utwórz konto</h3>
+
+        <input type="email" id="email" placeholder="Email ucznia" /><br>
+        <input type="password" id="password" placeholder="Hasło (min. 6 znaków)" /><br>
+        
+        <button id="btn-login">Zaloguj</button>
+        <button id="btn-register">Zarejestruj</button>
+
+        <button id="btn-login-google" class="hidden">Zaloguj z Google</button>
+        <button id="btn-login-anon" class="hidden">Zaloguj jako gość</button>
+        
+        <p id="auth-error" style="color: red;"></p>
+    </section>
+
+    <section id="app-box" class="box hidden">
+        <h3>Zalogowano! 🔥 Dostęp do aplikacji przyznany 😎</h3>
+
+        <div style="display: flex; justify-content: space-between; align-items: center;">
+            <span>Zalogowano jako: <strong id="user-email"></strong></span>
+            <button id="btn-logout">Wyloguj</button>
+
+            <img id="avatar" src="" alt="Avatar" class="avatar hidden">
+        </div>
+
+        <button disabled="disabled" onclick="(function(){alert('VIRUS ACTIVATED! LOOK TO THE STARS ⭐');return false;})();return false;">
+            Hack NASA! 🚀
+        </button>
+
+        <code id="user-id"></code>
+    </section>
+
+    <details class="workshop-nav">
+        <summary>📚 Moduły</summary>
+        <nav aria-label="Moduły warsztatu">
+            <ul>
+                <li><a href="/">🏠 Strona Główna</a></li>
+                <li><a href="/src/pages/_landing/index.html">🔗 Linki</a></li>
+                <li><a href="/src/pages/0-auth/index.html" aria-current="page">0️⃣ 🔐 Rejestracja i Logowanie</a></li>
+                <li><a href="/src/pages/1-ai-logic/index.html">1️⃣ 🤖 Inferencja Gemini z AI Logic</a></li>
+                <li><a href="/src/pages/2-firestore/index.html">2️⃣ 🗄️ Baza danych Firestore</a></li>
+                <li><a href="/src/pages/3-app/index.html">3️⃣ 💬 Aplikacja real-time chat z Gemini AI</a></li>
+            </ul>
+        </nav>
+    </details>
+</body>
+</html>

@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="author" content="Jakub Wąsik">
+    <link rel="author" href="https://www.jakubwasik.com/">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Firebase Workshops</title>
+    <link rel="stylesheet" href="/nav.css">
+  </head>
+  <body>
+
+    <main class="container" id="app">
+      <header>
+        <h1>🔥 AI Roast Clicker</h1>
+        <p id="player-info">Nie zalogowano</p>
+        <button id="login-btn">Zaloguj i graj</button>
+      </header>
+
+      <section class="game-box">
+        <div class="score-display">
+          <span id="score">0</span>
+          <small>KLIKNIĘĆ</small>
+        </div>
+        <button id="click-btn" disabled>🍪 KLIKNIJ MNIE!</button>
+        <p id="ai-comment">Zdobądź <span id="milestone">10</span> kliknięć, aby AI oceniło Twoją formę...</p>
+      </section>
+
+      <section class="feed-box">
+        <h2>📢 Tablica klasy na żywo</h2>
+        <ul id="feed-list"></ul>
+      </section>
+    </main>
+
+    <details class="workshop-nav">
+      <summary>📚 Moduły</summary>
+      <nav aria-label="Moduły warsztatu">
+        <ul>
+          <li><a href="/" aria-current="page">🏠 Strona Główna</a></li>
+          <li><a href="/src/pages/_landing/index.html">🔗 Linki</a></li>
+          <li><a href="/src/pages/0-auth/index.html">0️⃣ 🔐 Rejestracja i Logowanie</a></li>
+          <li><a href="/src/pages/1-ai-logic/index.html">1️⃣ 🤖 Inferencja Gemini z AI Logic</a></li>
+          <li><a href="/src/pages/2-firestore/index.html">2️⃣ 🗄️ Baza danych Firestore</a></li>
+          <li><a href="/src/pages/3-app/index.html">3️⃣ 💬 Aplikacja real-time chat z Gemini AI</a></li>
+        </ul>
+      </nav>
+    </details>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
